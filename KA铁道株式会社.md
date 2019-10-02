@@ -29,9 +29,10 @@ KA 起始城为距离服务器出生点最近的一站，在起始高原北麓�
 
 ### 铁路线
 #### 万神本线
-[新万神下野](https://github.com/KazukiMan/toy_minecraft/wiki/_new#ka-%E6%96%B0%E4%B8%87%E7%A5%9E%E4%B8%8B%E9%87%8E) - 万神空港 - 研发中心 - 博物馆西 - 公主坟 - [万神](https://github.com/KazukiMan/toy_minecraft/wiki/_new#ka-%E4%B8%87%E7%A5%9E) - 言诺诺 - 秋名东 - 小艾西 - [起始城](https://github.com/KazukiMan/toy_minecraft/wiki/_new#ka-%E8%B5%B7%E5%A7%8B%E5%9F%8E)
+[新万神下野](#KA-新万神下野) - 万神空港 - 研发中心 - 博物馆西 - 公主坟 - [万神](#KA-万神) - 言诺诺 - 秋名东 - 小艾西 - [起始城](#KA-起始城)
 
 #### 天城本线
+[新万神下野](#KA-新万神下野) - 天城 - 天城山 - 鸭蛋湖 - [神宫山](#KA-神宫山) - [万神](#KA-万神)
 
 #### 起始本线（规划中）
 
