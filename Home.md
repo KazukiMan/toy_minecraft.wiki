@@ -1,1 +1,1 @@
-Welcome to the toy_minecraft wiki!
+[进入主页](https://github.com/KazukiMan/toy_minecraft/wiki/%E7%8E%A9%E5%85%B7%E5%9B%BDMinecraft%E5%BB%BA%E8%AE%BE%E7%9C%81)
