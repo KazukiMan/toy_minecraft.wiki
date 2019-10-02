@@ -1,4 +1,27 @@
-# 玩具国Minecraft建设省 
+<style type="text/css">
+a:link { 
+color:#3C3C3C; 
+text-decoration:underline; 
+} 
+a:visited { 
+color:#0000FF; 
+text-decoration:none; 
+} 
+a:hover { 
+color:#FF00FF; 
+text-decoration:none; 
+} 
+a:active { 
+color:#D200D2; 
+text-decoration:none; 
+} 
+</style>
+
+
+<a href="http://baidu.com" target='_blank'>****</a>
+————————————————
+版权声明：本文为CSDN博主「HeroKern」的原创文章，遵循 CC 4.0 BY-SA 版权协议，转载请附上原文出处链接及本声明。
+原文链接：https://blog.csdn.net/qq_21792169/article/details/50950680
 
 欢迎来到玩具国Minecraft建设省（toy_minecraft project）的官方wiki，在这里将会对本计划的全部建筑进行介绍
 
