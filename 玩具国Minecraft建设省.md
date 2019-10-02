@@ -39,15 +39,4 @@
 
 [玩具国Minecraft建设省 建筑师](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88)
 
-[八神白夜](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%85%AB%E7%A5%9E%E7%99%BD%E5%A4%9C)
-[玩具](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E7%8E%A9%E5%85%B7)
-[乐平](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E4%B9%90%E5%B9%B3)
-[奏雪](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%A5%8F%E9%9B%AA)
-[山下水鼠](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%B1%B1%E4%B8%8B%E6%B0%B4%E9%BC%A0)
-[八神青叶](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%85%AB%E7%A5%9E%E9%9D%92%E5%8F%B6)
-[KiosChan](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#kioschan)
-[hex](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#hex)
-[Komiir](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#komiir)
-[言诺](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E8%A8%80%E8%AF%BA)
-[烤箱](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E7%83%A4%E7%AE%B1)
-[reinstallarch](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#reinstallarch)
+[八神白夜](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%85%AB%E7%A5%9E%E7%99%BD%E5%A4%9C)，[玩具](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E7%8E%A9%E5%85%B7)，[乐平](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E4%B9%90%E5%B9%B3)，[奏雪](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%A5%8F%E9%9B%AA)，[山下水鼠](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%B1%B1%E4%B8%8B%E6%B0%B4%E9%BC%A0)，[八神青叶](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E5%85%AB%E7%A5%9E%E9%9D%92%E5%8F%B6)，[KiosChan](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#kioschan)，[hex](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#hex)，[Komiir](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#komiir)，[言诺](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E8%A8%80%E8%AF%BA)，[烤箱](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#%E7%83%A4%E7%AE%B1)，[reinstallarch](https://github.com/KazukiMan/toy_minecraft/wiki/%E5%BB%BA%E7%AD%91%E5%B8%88#reinstallarch)
