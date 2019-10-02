@@ -5,3 +5,6 @@
 
 ## 行政区别建筑表
 [起始市](https://github.com/KazukiMan/toy_minecraft/wiki/%E8%B5%B7%E5%A7%8B%E5%B8%82)
+
+[无名市](https://github.com/KazukiMan/toy_minecraft/wiki/%E6%97%A0%E5%90%8D%E5%B8%82)
+
